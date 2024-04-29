@@ -203,22 +203,13 @@
 - Params:
   - `challengeId`: UUID
 - Response:
-  - `challengeId`: UUID
-  - `challengeTitle`: String
-  - `challengeContents`: String
-  - `startDate`: Date
-  - `endDate`: Date
-- Response Examples:
+  - `success`: Boolean
+- Response Example:
 ```json
 {
-    "challengeId": "f30985cc-e36c-49d3-acc1-e6ee9e243b0a",
-    "challengeTitle": "Water Drinking Challenge",
-    "challengeContents": "Ensure you drink 2 liters of water each day.",
-    "startDate": "2024-05-01",
-    "endDate": "2024-05-07"
+    "success": true
 }
-```
-#### 4. Delete Challenge
+```#### 4. Delete Challenge
 - Endpoint: `/challenges/delete`
 - Method: `POST`
 - Request:
