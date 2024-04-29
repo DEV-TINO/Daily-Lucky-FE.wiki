@@ -207,25 +207,23 @@
 - Response Example:
 ```json
 {
+    "success": true
+}
+```
+#### 4. Find Selected Challenge
+- Endpoint: `/challenges/select`
+- Method: `GET`
+- Response:
+  - `success`: Boolean
+- Response Example:
+```json
+{
     "challengeId": "f30985cc-e36c-49d3-acc1-e6ee9e243b0a",
     "challengeTitle": "Water Drinking Challenge",
     "challengeContents": "Drink at least 2 liters of water daily",
     "startDate": "2024-05-01",
     "endDate": "2024-05-07",
     "active": true
-}
-```
-#### 4. Find Selected Challenge
-- Endpoint: `/challenges/select`
-- Method: `GET`
-- Params:
-  - `challengeId`: UUID
-- Response:
-  - `success`: Boolean
-- Response Example:
-```json
-{
-    "success": true
 }
 ```
 #### 5. Delete Challenge
