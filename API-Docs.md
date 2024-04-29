@@ -176,12 +176,12 @@
 - Method: `GET`
 - Response:
   - `challenges`: Array[Object]
-  - `challengeId`: UUID
-  - `challengeTitle`: String
-  - `challengeContents`: String
-  - `startDate`: Date
-  - `endDate`: Date
-  - `active`: Boolean
+    - `challengeId`: UUID
+    - `challengeTitle`: String
+    - `challengeContents`: String
+    - `startDate`: Date
+    - `endDate`: Date
+    - `active`: Boolean
 - Response Examples:
 ```json
 {
@@ -203,7 +203,12 @@
 - Params:
   - `challengeId`: UUID
 - Response:
-  - `success`: Boolean
+  - `challengeId`: UUID
+  - `challengeTitle`: String
+  - `challengeContents`: String
+  - `startDate`: Date
+  - `endDate`: Date
+  - `active`: Boolean
 - Response Example:
 ```json
 {
