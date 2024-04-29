@@ -181,7 +181,7 @@
   - `challengeContents`: String
   - `startDate`: Date
   - `endDate`: Date
-  - `isActive`: Boolean
+  - `active`: Boolean
 - Response Examples:
 ```json
 {
