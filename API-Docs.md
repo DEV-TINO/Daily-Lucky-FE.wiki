@@ -35,7 +35,7 @@
                 "year": 2024,
                 "month": 4,
                 "date": 1,
-                "day": "Sun,
+                "day": "Sun",
                 "emojiType": "Happy" 
            }
     ]
