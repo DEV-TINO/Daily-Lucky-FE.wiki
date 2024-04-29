@@ -1,16 +1,18 @@
 # Emoji
 ## Lucky(Default)
-![happy-lucky-no-bg 5](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/d3ce1179-23d7-455d-a45f-d20b6e994d3b)
+![lucky-lucky](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/ecc8d4e3-fa65-4f20-bbb1-301e98964326)
 
 ## Happy
-![happy-lucky-no-bg 2](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/101ff49c-88ab-40f0-a01e-4a95f39df9e2)
+![lucky-happy-2 1](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/e6fbd590-48ce-4dbe-bd2e-cbac8603b283)
 
 ## Sad
-![happy-lucky-no-bg 4](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/78a74e5a-5c01-4586-a7b9-4120a7041d44)
+![lucky-sad](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/9a2ee509-2560-4ef4-a9c6-a987ccd97fb8)
 
 ## Angry
-![happy-lucky-no-bg 3](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/f15145cb-4e99-4a32-bd34-4f5d87f6e8cf)
+![lucky-angry](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/048f96bd-121c-49cd-a5b7-64d066132bb7)
 
+# Font
+- `Nanum DdaDdeusHanJagBye`
 
 # Pages
 ## Splash Page
