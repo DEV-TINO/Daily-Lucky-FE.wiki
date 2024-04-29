@@ -192,7 +192,7 @@
             "challengeContents": "Drink at least 2 liters of water daily",
             "startDate": "2024-05-01",
             "endDate": "2024-05-07",
-            "isActive": true
+            "active": true
         }
     ]
 }
@@ -212,7 +212,7 @@
     "challengeContents": "Drink at least 2 liters of water daily",
     "startDate": "2024-05-01",
     "endDate": "2024-05-07",
-    "isActive": true
+    "active": true
 }
 ```
 #### 4. Find Selected Challenge
