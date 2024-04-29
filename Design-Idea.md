@@ -1,3 +1,5 @@
+# Color
+
 # Emoji
 ## Lucky(Default)
 ![lucky-lucky](https://github.com/DEV-TINO/Daily-Lucky-FE/assets/90247223/ecc8d4e3-fa65-4f20-bbb1-301e98964326)
