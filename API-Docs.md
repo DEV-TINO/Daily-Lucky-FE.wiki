@@ -209,7 +209,8 @@
 {
     "success": true
 }
-```#### 4. Delete Challenge
+```
+#### 4. Delete Challenge
 - Endpoint: `/challenges/delete`
 - Method: `POST`
 - Request:
