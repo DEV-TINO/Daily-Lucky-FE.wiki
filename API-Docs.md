@@ -104,7 +104,7 @@
 - Endpoint: `/posts/delete`
 - Method: `POST`
 - Request:
-  - postId: UUID
+  - `postId`: UUID
 - Request Example:
 ```json
 {
