@@ -121,5 +121,120 @@
 ```
 ---
 ### Emojis
+#### 1. List Emojis
+- Endpoint: `/emojis`
+- Method: `GET`
+- Response:
+  - `emojis`: Array[Object]
+  - `emojiType`: String
+  - `emojiUrl`: String
+- Response Examples
+```json
+{
+    "emojis": [
+        {
+            "emojiType": "Happy",
+            "emojiUrl": "/emojis/happy.png"
+        },
+        {
+            "emojiType": "Sad",
+            "emojiUrl": "/emojis/sad.png"
+        }
+    ]
+}
+```
+---
 
 ### Challenges
+#### 1. Create Challenge
+- Endpoint: `/challenges/create`
+- Method: `POST`
+- Request:
+  - `challengeTitle`: String
+  - `challengeContents`: String
+  - `startDate`: Date
+  - `endDate`: Date
+- Request Examples:
+```json
+{
+    "challengeTitle": "Step Count Challenge",
+    "challengeContents": "Reach 10,000 steps daily for a week",
+    "startDate": "2024-05-01",
+    "endDate": "2024-05-07"
+}
+```
+- Response:
+  - `success`: Boolean
+- Response Examples
+```json
+{
+    "success": true
+}
+```
+#### 2. List Challenges
+- Endpoint: `/challenges`
+- Method: `GET`
+- Response:
+  - `challenges`: Array[Object]
+  - `challengeId`: UUID
+  - `challengeTitle`: String
+  - `challengeContents`: String
+  - `startDate`: Date
+  - `endDate`: Date
+  - `isActive`: Boolean
+- Response Examples:
+```json
+{
+    "challenges": [
+        {
+            "challengeId": "f30985cc-e36c-49d3-acc1-e6ee9e243b0a",
+            "challengeTitle": "Water Drinking Challenge",
+            "challengeContents": "Drink at least 2 liters of water daily",
+            "startDate": "2024-05-01",
+            "endDate": "2024-05-07",
+            "isActive": true
+        }
+    ]
+}
+```
+#### 3. Select Challenge
+- Endpoint: `/challenges/select/{challengeId}`
+- Method: `GET`
+- Params:
+  - `challengeId`: UUID
+- Response:
+  - `challengeId`: UUID
+  - `challengeTitle`: String
+  - `challengeContents`: String
+  - `startDate`: Date
+  - `endDate`: Date
+- Response Examples:
+```json
+{
+    "challengeId": "f30985cc-e36c-49d3-acc1-e6ee9e243b0a",
+    "challengeTitle": "Water Drinking Challenge",
+    "challengeContents": "Ensure you drink 2 liters of water each day.",
+    "startDate": "2024-05-01",
+    "endDate": "2024-05-07"
+}
+```
+#### 4. Delete Challenge
+- Endpoint: `/challenges/delete`
+- Method: `POST`
+- Request:
+  - `challengeId`: UUID
+- Request Example:
+```json
+{
+    "challengeId": "f30985cc-e36c-49d3-acc1-e6ee9e243b0a"
+}
+```
+- Response:
+  - `success`: Boolean
+- Response Example:
+```json
+{
+    "success": true
+}
+```
+
