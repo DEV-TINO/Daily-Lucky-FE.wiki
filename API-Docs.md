@@ -69,7 +69,7 @@
     "imageUrl": "/images/1604b772-adc0-4212-8a90-81186c57f598.png"
 }
 ```
-#### Create Post
+#### 3. Create Post
 - Endpoint: `/posts/create`
 - Method: `POST`
 - Request:
